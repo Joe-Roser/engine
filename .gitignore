@@ -1,0 +1,5 @@
+.zig-cache
+assets/shaders/out
+assets/samurai.png
+zig-out
+zig-pkg

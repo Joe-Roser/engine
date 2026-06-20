@@ -1,0 +1,17 @@
+.{
+    .name = .engine,
+    .version = "0.0.1",
+    .dependencies = .{
+        .dlibs = .{
+            .url = "../dlibs",
+            .hash = "dlibs-0.0.1-M7CWdhXlmCZV2lCLYFuXK8_RBK3D0YsdANRyciYzBr_O",
+        },
+        .shader_tools = .{
+            .url = "../shader_tools.zig/",
+            .hash = "shader_tools-0.0.1-UF2nvNUOTQ0lYCoCSK2o13alJLmvlmAbBojqENG8CVRq",
+        },
+    },
+    .minimum_zig_version = "0.16.0",
+    .paths = .{""},
+    .fingerprint = 0xe8a81a8d41a5e684,
+}
